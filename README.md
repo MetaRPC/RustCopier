@@ -52,7 +52,12 @@ These tools do not place trades or connect your accounts. MetaRPC provides devel
 
 Start with the read-only example above, then use disposable demo accounts for a copying test. The [lifecycle recipes](https://metarpc.github.io/RustCopier/recipes/) show the SDK workflow; [position sizing](https://metarpc.github.io/RustCopier/sizing/) explains the settings, and [troubleshooting](https://metarpc.github.io/RustCopier/troubleshooting/) covers rejected trades and uncertain outcomes.
 
-- [Watch the recorded copier troubleshooting walkthrough](https://mrpc.pro/tutorials/console/copier-troubleshooting?utm_source=github&utm_medium=referral&utm_campaign=sdk_guides_nov12&utm_content=rustcopier) — a real demo rejection, corrected volume, and verified opening/closing. This video uses the control panel; use this SDK's recipes for code.
+### MT5 error 10019 · Why did the follower request 100 lots?
+
+In the [recorded demo](https://mrpc.pro/tutorials/console/copier-troubleshooting?lang=en&utm_source=github&utm_medium=referral&utm_campaign=copier_lessons_dec16&utm_content=rustcopier_en_errors), the master opened 0.01 lots. The follower requested 100 lots and received `TRADE_RETCODE_NO_MONEY`. Check the follower’s sizing rule and available margin before retrying. A request can pass the volume checks and still be rejected.
+
+[Follow the setup](https://mrpc.pro/tutorials/console/copier-gui?lang=en&utm_source=github&utm_medium=referral&utm_campaign=copier_lessons_dec16&utm_content=rustcopier_en_setup) and match the master and follower tickets in Results. Verify both the opening fill and the close on each account. [See the exact video chapters and read-only notebook previews in 16 languages](https://github.com/MetaRPC/MetaRPC/blob/main/copier-lab/mt5-error-10019.md).
+
 - [Open the control panel](https://mrpc.pro/my) to inspect your account pair and trade results.
 - [Pricing](https://mrpc.pro/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_readme_pricing&utm_content=rustcopier_en#pricing) — hosted terminals and copying can incur service charges, including on broker demo accounts. Demo funds are not MetaRPC service credit.
 
