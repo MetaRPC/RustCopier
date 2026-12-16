@@ -4,7 +4,7 @@ Authenticate, configure a master–follower relationship, inspect its state, pau
 
 **[Documentation](https://metarpc.github.io/RustCopier/) · [Quickstart](https://metarpc.github.io/RustCopier/quickstart/) · [Authentication](https://metarpc.github.io/RustCopier/authentication/) · [API reference](https://metarpc.github.io/RustCopier/reference/)**
 
-**Check access before copying.** [List your copiers with Rust](https://mrpc.pro/sdks/rust?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rustcopier_en#copier) using a server-side API key. An empty list can be valid. This example does not start copying or submit orders.
+**Check access before copying.** [List your copiers with Rust](https://mrpc.pro/sdks/rust?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rustcopier_en#copier) using a server-side API key. [Preview the Rust REST request](https://livecodes.io/?mode=result&config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&htmlAttrs=data-lab%3D%22copy--rust%22) without a key. An empty list can be valid. Listing configurations does not start copying or submit orders.
 
 <details>
 <summary>Read-only guide in 16 languages</summary>
@@ -54,7 +54,7 @@ Start with the read-only example above, then use disposable demo accounts for a 
 
 - [Watch the recorded copier troubleshooting walkthrough](https://mrpc.pro/tutorials/console/copier-troubleshooting?utm_source=github&utm_medium=referral&utm_campaign=sdk_guides_nov12&utm_content=rustcopier) — a real demo rejection, corrected volume, and verified opening/closing. This video uses the control panel; use this SDK's recipes for code.
 - [Open the control panel](https://mrpc.pro/my) to inspect your account pair and trade results.
-- [Pricing](https://mrpc.pro/#pricing) — hosted terminals and copying can incur service charges, including on broker demo accounts. Demo funds are not MetaRPC service credit.
+- [Pricing](https://mrpc.pro/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_readme_pricing&utm_content=rustcopier_en#pricing) — hosted terminals and copying can incur service charges, including on broker demo accounts. Demo funds are not MetaRPC service credit.
 
 ## Scope and verification
 
